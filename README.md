@@ -17,4 +17,4 @@ open to SDE roles or something like that
 
 [linkedin](https://linkedin.com/in/arhaansiddiquee) · [x](https://x.com/ArhaanSiddique0) · [behance](https://www.behance.net/arhaansiddiquee) · siddiqueearhaan@gmail.com
 
-![stats](https://gitcommitcard.netlify.app/api?user=Arhaan-Siddiquee&lc=ArhaanSiddiquee&show=commits,solved,hard)
+<img src="https://gitcommitcard.netlify.app/api?user=Arhaan-Siddiquee&lc=ArhaanSiddiquee&show=commits,solved,hard&v=7" width="420" alt="stats" />

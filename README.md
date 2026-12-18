@@ -19,3 +19,12 @@ i build things across the stack, and i'll happily lose an evening to a leetcode 
 open to SDE roles or something like that
 
 [linkedin](https://linkedin.com/in/arhaansiddiquee) · [x](https://x.com/ArhaanSiddique0) · [behance](https://www.behance.net/arhaansiddiquee) · siddiqueearhaan@gmail.com
+
+<br clear="both"/>
+
+---
+
+### check out my portfolio (it's fun)
+<a href="https://arhaan-dev.vercel.app/">
+  <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/5b46be09-5048-4f6f-8773-f9f8e5f1a6dd" />
+</a>

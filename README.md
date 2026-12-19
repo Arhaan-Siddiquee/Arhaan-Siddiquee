@@ -24,7 +24,7 @@ open to SDE roles or something like that
 
 ---
 
-### check out my portfolio (it's fun)
+### check out my portfolio (it's fun in full screen)
 <a href="https://arhaan-dev.vercel.app/">
   <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/5b46be09-5048-4f6f-8773-f9f8e5f1a6dd" />
 </a>

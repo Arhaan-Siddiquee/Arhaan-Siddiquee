@@ -2,10 +2,7 @@
 
 cs undergrad at srmist (`'27`), building backend systems, developer tools, and interfaces.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gitcommitcard.netlify.app/api?user=Arhaan-Siddiquee&lc=ArhaanSiddiquee&card=galaxy&theme=dark&v=9">
-  <img align="right" width="440" src="https://gitcommitcard.netlify.app/api?user=Arhaan-Siddiquee&lc=ArhaanSiddiquee&card=galaxy&theme=light&v=9" alt="pinned repositories">
-</picture>
+<a href="https://github.com/Arhaan-Siddiquee/Bhu-Policy-AI"><img align="right" width="49%" alt="Bhu-Policy-AI" src="https://raw.githubusercontent.com/Arhaan-Siddiquee/GitHub-Card/main/public/galaxy/orbit-1.svg?v=3"></a><a href="https://github.com/Arhaan-Siddiquee/Enigma"><img align="right" width="49%" alt="Enigma" src="https://raw.githubusercontent.com/Arhaan-Siddiquee/GitHub-Card/main/public/galaxy/orbit-2.svg?v=3"></a><a href="https://github.com/Arhaan-Siddiquee/10xCoders"><img align="right" width="49%" alt="10xCoders" src="https://raw.githubusercontent.com/Arhaan-Siddiquee/GitHub-Card/main/public/galaxy/orbit-3.svg?v=3"></a><a href="https://github.com/Arhaan-Siddiquee/ShikshaSoladuAI"><img align="right" width="49%" alt="ShikshaSoladuAI" src="https://raw.githubusercontent.com/Arhaan-Siddiquee/GitHub-Card/main/public/galaxy/orbit-4.svg?v=3"></a><a href="https://github.com/Arhaan-Siddiquee/backend_vertex"><img align="right" width="49%" alt="backend_vertex" src="https://raw.githubusercontent.com/Arhaan-Siddiquee/GitHub-Card/main/public/galaxy/orbit-5.svg?v=3"></a><a href="https://github.com/Arhaan-Siddiquee/fitflow-excercise"><img align="right" width="49%" alt="fitflow-excercise" src="https://raw.githubusercontent.com/Arhaan-Siddiquee/GitHub-Card/main/public/galaxy/orbit-6.svg?v=3"></a>
 
 i build things across the stack, and i'll happily lose an evening to a leetcode hard.
 
